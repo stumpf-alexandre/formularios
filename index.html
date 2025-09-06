@@ -5,11 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="stylesheet" href="./CSS/global.css">
   <link rel="stylesheet" href="./CSS/style.css">
-  <title>Estilizando Formularios</title>
+  <title>Formulários</title>
 </head>
 <body>
-  <h2>Estilizando Formularios</h2>
-  <form>
+  <h1>Formulários</h1>
+  <h2>Estilizando Formulários</h2>
+  <form id="form1">
     <fieldset><!--agrupa dados semelhantes-->
       <legend>Detalhes de contato</legend>
       <div>
@@ -46,5 +47,22 @@
       </div>
     </fieldset>
   </form>
+  <hr>
+  <div id="form2">
+    <div id="container">
+      <img src="./image/perfil.png" alt="Imagem generica de usuário">
+      <form>
+        <div>
+          <input class="log email" type="email" name="email" id="email" placeholder="Digite seu e-mail">
+        </div>
+        <div>
+          <input class="log pass" type="password" name="senha" id="senha" placeholder="Digite sua senha">
+        </div>
+        <div>
+          <input class="log submit" type="submit" value="Logar">
+        </div>
+      </form>
+    </div>
+  </div>
 </body>
 </html>

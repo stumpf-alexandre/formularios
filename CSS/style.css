@@ -1,3 +1,11 @@
+h1 {
+  text-align: center;
+}
+
+#form1{
+  height: 90vh;
+}
+
 fieldset {
   margin: 1em 0;
   padding: 1em;
@@ -29,4 +37,63 @@ textarea {
   width: 40em;
   height: 18em;
   padding: 0.2em;
+}
+
+#form2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #643d87 url(../image/fundo.jpg) no-repeat top center;
+}
+
+#container {
+  width: 400px;
+  height: 300px;
+  background-color: rgba(255, 255, 255, 0.3);
+  -webkit-border-radius: 10px;
+  -moz-border-radius: 10px;
+  border-radius: 10px;
+  text-align: center;
+  
+}
+
+#container img {
+  width: 120px;
+  height: 120px;
+  margin-top: -60px;
+  margin-bottom: 30px;
+}
+
+.log {
+  width: 80%;
+  height: 40px;
+  font-size: 18px;
+  margin-bottom: 10px;
+  background-color: #fff;
+  padding-left: 40px;
+  border: none;
+  background-repeat: no-repeat;
+  background-position: 10px center;
+}
+
+input.email {
+  background-image: url(../image/icone-usuario.png);
+}
+
+input.pass {
+  background-image: url(../image/icone-cadeado.png);
+}
+
+input.submit {
+  width: 60%;
+  height: 45px;
+  padding: 5px 20px;
+  color: #fff;
+  border: 2px solid #db7d00;
+  background-color: #f79300;
+  background: -webkit-linear-gradient(to bottom, #faa600 0%, #f68a00 100%);
+  background: -moz-linear-gradient(to bottom, #faa600 0%, #f68a00 100%);
+  background: -o-linear-gradient(to bottom, #faa600 0%, #f68a00 100%);
+  background: linear-gradient(to bottom, #faa600 0%, #f68a00 100%);
 }
