@@ -1,0 +1,32 @@
+fieldset {
+  margin: 1em 0;
+  padding: 1em;
+  margin: 0.9em;
+  border: 1px solid #ccc;
+  background: #f8f8f8;
+}
+
+legend {
+  font-weight: bold;
+}
+
+label {
+  display: block;
+  cursor: pointer;
+}
+
+input {
+  width: 20em;
+  margin-bottom: 0.5em;
+}
+
+input.radio {
+  width: auto;
+  margin-right: 1em;
+}
+
+textarea {
+  width: 40em;
+  height: 18em;
+  padding: 0.2em;
+}

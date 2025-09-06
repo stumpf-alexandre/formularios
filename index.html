@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./CSS/global.css">
+  <link rel="stylesheet" href="./CSS/style.css">
+  <title>Estilizando Formularios</title>
+</head>
+<body>
+  <h2>Estilizando Formularios</h2>
+  <form>
+    <fieldset><!--agrupa dados semelhantes-->
+      <legend>Detalhes de contato</legend>
+      <div>
+        <label for="nome">Nome:</label>
+        <input type="text" name="nome" id="nome" placeholder="Digite seu nome">
+      </div>
+      <div>
+        <label for="email">E-mail:</label>
+        <input type="email" name="email" id="email" placeholder="Digite seu e-mail">
+      </div>
+      <div>
+        <label for="url">URL:</label>
+        <input type="text" name="url" id="url" placeholder="Digite seu site">
+      </div>
+    </fieldset>
+    <fieldset>
+      <legend>Comentários</legend>
+      <div>
+        <label for="mensagem">Mensagem:</label>
+        <textarea name="mensagem" id="mensagem" placeholder="Digite sua mensagem"></textarea>
+      </div>
+    </fieldset>
+    <fieldset>
+      <legend>Lembrar de Mim</legend>
+      <div>
+        <label>
+          <input class="radio" type="radio" name="lembrar" id="sim">Sim
+        </label>
+      </div>
+      <div>
+        <label>
+          <input class="radio" type="radio" name="lembrar" id="nao">Não
+        </label>
+      </div>
+    </fieldset>
+  </form>
+</body>
+</html>
